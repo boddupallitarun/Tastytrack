@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TastyTract - Restaurant</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+    <link rel="stylesheet" href="utility.css">
+    <link rel="stylesheet" href="home.css">
+    <link rel="icon" href="icon.svg " >
+    
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <img src="images/Tastytrack2.webp" width="100px" alt="Logo">
+        <div class="logo">TastyTrack</div>
+        <div class="search-bar">
+            <input type="text" placeholder="Search food...">
+            <button><i class="fa-solid fa-magnifying-glass"></i></button>
+        </div>
+        <div class="nav-links">
+            <div class="location">
+                <span  class="bolder"><h3>Delievery within 9 min</h3></span>
+                <select name="" id="">
+                <option value="location">location</option>
+            <option value="location">Hyderabad</option></select>
+            </div>
+            <a class="hello" href="login.html">Login <i class="fa-solid fa-user"></i></a>
+            <a class="hello" href="cart.html">Cart <i class="fa-solid fa-cart-shopping"></i></a>
+        </div>
+    </nav>
+
+    <!-- Hero Section (Image Slideshow) -->
+    <div class="hero">
+        <img src="images/rachel-park-hrlvr2ZlUNk-unsplash.jpg" class="hero-image active">
+        <img src="images/lily-banse--YHSwy6uqvk-unsplash.jpg" class="hero-image">
+        <img src="images/brooke-lark-aGjP08-HbYY-unsplash.jpg" class="hero-image">
+    </div>
+
+    <!-- Food Items Section -->
+    <section class="food-section">
+        <h1>Our Menu</h1>
+        <div id="food-container" class="food-grid"></div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>Follow us on 
+            <a href="#">Facebook</a> | 
+            <a href="#">Instagram</a> | 
+            <a href="#">Twitter</a>
+        </p>
+        <p>&copy; 2025 TastyTrack. All Rights Reserved.</p>
+        <p><a href="#">Download on Play Store</a> | <a href="#">Download on App Store</a></p>
+    </footer>
+<script src="home.js"></script>
+    </body>
+</html>
